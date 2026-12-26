@@ -206,10 +206,10 @@ importers:
         version: 16.6.1
       fastmcp:
         specifier: ^3.25.3
-        version: 3.25.4(hono@4.11.1)(supports-color@7.2.0)
+        version: 3.25.4(hono@4.13.28)(supports-color@7.2.0)
       hono:
         specifier: ^4.10.7
-        version: 4.11.1
+        version: 4.13.28
       zod:
         specifier: ^4.1.13
         version: 4.2.1
@@ -2070,8 +2070,8 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hono@4.11.1:
-    resolution: {integrity: sha512-KsFcH0xxHes0J4zaQgWbYwmz3UPOOskdqZmItstUG93+Wk1ePBLkLGwbP9zlmh1BFUiL8Qp+Xfu9P7feJWpGNg==}
+  hono@4.13.28:
+    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
   hookable@5.5.3:
@@ -3204,9 +3204,9 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@hono/node-server@1.19.7(hono@4.11.1)':
+  '@hono/node-server@1.19.7(hono@4.13.28)':
     dependencies:
-      hono: 4.11.1
+      hono: 4.13.28
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -3255,9 +3255,9 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@modelcontextprotocol/sdk@1.25.1(hono@4.11.1)(supports-color@7.2.0)(zod@4.2.1)':
+  '@modelcontextprotocol/sdk@1.25.1(hono@4.13.28)(supports-color@7.2.0)(zod@4.2.1)':
     dependencies:
-      '@hono/node-server': 1.19.7(hono@4.11.1)
+      '@hono/node-server': 1.19.7(hono@4.13.28)
       ajv: 8.17.1
       ajv-formats: 3.0.1
       content-type: 1.0.5
@@ -4341,9 +4341,9 @@ snapshots:
 
   fast-uri@3.1.0: {}
 
-  fastmcp@3.25.4(hono@4.11.1)(supports-color@7.2.0):
+  fastmcp@3.25.4(hono@4.13.28)(supports-color@7.2.0):
     dependencies:
-      '@modelcontextprotocol/sdk': 1.25.1(hono@4.11.1)(supports-color@7.2.0)(zod@4.2.1)
+      '@modelcontextprotocol/sdk': 1.25.1(hono@4.13.28)(supports-color@7.2.0)(zod@4.2.1)
       '@standard-schema/spec': 1.1.0
       execa: 9.6.1
       file-type: 21.1.1(supports-color@7.2.0)
@@ -4507,7 +4507,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@4.11.1: {}
+  hono@4.13.28: {}
 
   hookable@5.5.3: {}
 
