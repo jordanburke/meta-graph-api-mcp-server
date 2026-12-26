@@ -1,8 +1,6 @@
 # Hoist CLI tool binaries from peer dependencies.
 # pnpm only reads auth/registry from .npmrc; all other settings live here.
 publicHoistPattern:
-  - "*eslint*"
-  - "*prettier*"
   - "*vitest*"
   - "typescript"
   - "*rimraf*"
