@@ -43,9 +43,14 @@
   },
   "devDependencies": {
     "@types/node": "^24.10.4",
-    "ts-builds": "^4.7.0",
+    "@typescript/native": "npm:typescript@7.1.2",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
+    "oxlint-tsgolint": "7.1.2000",
+    "ts-builds": "^5.2.0",
     "tsdown": "^0.18.0",
-    "tsx": "^4.21.0"
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
   },
   "dependencies": {
     "dotenv": "^16.6.1",
@@ -68,6 +73,5 @@
     "lib",
     "dist"
   ],
-  "prettier": "ts-builds/prettier",
   "packageManager": "pnpm@12.21.0+sha512.66fd8278ee28935ce951792d34367ff3af5c432a2756445823029533835b8da529bbe0be5130afd56ed0713fb8789e47bad82d93bd5ae2fe54b15562d6276ef0"
 }
